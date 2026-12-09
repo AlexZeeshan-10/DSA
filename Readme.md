@@ -127,13 +127,14 @@ This repository uses **GitHub Actions** to automatically maintain its health and
 
 | Topic | Problems Solved |
 |-------|-----------------|
+| 0. Strings | 1 |
 | 1. The Basics | 14 |
 | 2. Sorting Techniques | 3 |
 | 3. Array Problems | 28 |
 | 4. Binary Search | 27 |
 | 5. LinkedList | 24 |
 | 6. Recursions | 1 |
-| **Total** | **97** |
+| **Total** | **98** |
 
 <!-- PROGRESS_TRACKER_END -->
 
