@@ -1,0 +1,8 @@
+0_revision.cpp
+0_revision.exe
+.vscode/
+.idea/
+cmake-build-*/
+*.exe
+input.txt
+output.txt

@@ -12,6 +12,7 @@ int revNum(int n){
         l = (l*10) + s;
 	}
     cout << l;
+    return l;
 }
 
 
@@ -52,6 +53,7 @@ bool isPrime(int n)
     else{
         return 0;
     }
+    return 0;
 }
 
 int checkPD(int n){
@@ -148,7 +150,7 @@ int GCD(long long n, long long q){
         else if (b ==0)
             return a;
     }
-    
+    return (a == 0) ? b : a;
 }
 
 int main (){

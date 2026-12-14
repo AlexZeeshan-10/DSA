@@ -1,106 +1,28 @@
-cmake_minimum_required(VERSION 4.3)
-project(DSA)
+cmake_minimum_required(VERSION 3.20)
+project(DSA LANGUAGES CXX)
 
-set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS ON)
 
-add_executable(DSA
-        "0. Strings/0-introToStrings.cpp"
-        "0. Strings/2-longestPalindrome.cpp"
-        "1. The Basics/0_revision.cpp"
-        "1. The Basics/1-demo.cpp"
-        "1. The Basics/10-recursions.cpp"
-        "1. The Basics/12-multirecursions.cpp"
-        "1. The Basics/13-Hashing.cpp"
-        "1. The Basics/13-mapping.cpp"
-        "1. The Basics/2-array.cpp"
-        "1. The Basics/3-ifelse.cpp"
-        "1. The Basics/4-loop.cpp"
-        "1. The Basics/5-function.cpp"
-        "1. The Basics/5-patterns.cpp"
-        "1. The Basics/6-DSA_STL.cpp"
-        "1. The Basics/7-basic_maths.cpp"
-        "1. The Basics/8-recursions.cpp"
-        "1. The Basics/9-recursions.cpp"
-        "2. Sorting Techniques/14-sorting1.cpp"
-        "2. Sorting Techniques/15-sorting2.cpp"
-        "2. Sorting Techniques/16-sorting3.cpp"
-        "3. Array Problems/17-array_related_ques.cpp"
-        "3. Array Problems/18-array_union_and_intsec.cpp"
-        "3. Array Problems/19-find_element.cpp"
-        "3. Array Problems/20-subarray_prob.cpp"
-        "3. Array Problems/21-two_sum.cpp"
-        "3. Array Problems/22-sort.cpp"
-        "3. Array Problems/23-Majority_ele.cpp"
-        "3. Array Problems/24-Kadane-algo.cpp"
-        "3. Array Problems/25-buyandsell.cpp"
-        "3. Array Problems/26-rearrangebysign.cpp"
-        "3. Array Problems/27-next_permutation.cpp"
-        "3. Array Problems/28-leaderArray.cpp"
-        "3. Array Problems/29-longest_seq.cpp"
-        "3. Array Problems/30-setMatrix_zeros.cpp"
-        "3. Array Problems/31-rotateMatrix_90.cpp"
-        "3. Array Problems/32-spiraLMatrix.cpp"
-        "3. Array Problems/33-subarraySumEqualsK.cpp"
-        "3. Array Problems/34-pascalTriangle.cpp"
-        "3. Array Problems/35-majorityElemnt2.cpp"
-        "3. Array Problems/36-3sum.cpp"
-        "3. Array Problems/37-4sum.cpp"
-        "3. Array Problems/38-subarrayXOR.cpp"
-        "3. Array Problems/39-merge_Overlapping.cpp"
-        "3. Array Problems/40-mergeSort_arrays.cpp"
-        "3. Array Problems/41-findMissingRepeating.cpp"
-        "3. Array Problems/42-countInversion.cpp"
-        "3. Array Problems/43-reveresePairs.cpp"
-        "3. Array Problems/44-maximumProduct.cpp"
-        "4. Binary Search/45-BS_Intro.cpp"
-        "4. Binary Search/46-lower_upperBound.cpp"
-        "4. Binary Search/47-firstAndLastOccur.cpp"
-        "4. Binary Search/48-searchEleRotSortArr1.cpp"
-        "4. Binary Search/49-searchEleRotSortArr2.cpp"
-        "4. Binary Search/50-minInRotSortArr.cpp"
-        "4. Binary Search/51-findArrRotTime.cpp"
-        "4. Binary Search/52-singleEleSortArr.cpp"
-        "4. Binary Search/53-findPeakEle.cpp"
-        "4. Binary Search/54-findSqrt.cpp"
-        "4. Binary Search/55-findNthRoot.cpp"
-        "4. Binary Search/56-kokoEatingBananas.cpp"
-        "4. Binary Search/57-minDaysForMBouq.cpp"
-        "4. Binary Search/58-findSmallestDivisor.cpp"
-        "4. Binary Search/59-capacityToShipPkg.cpp"
-        "4. Binary Search/60-findKthMissingNum.cpp"
-        "4. Binary Search/61-aggressiveCows.cpp"
-        "4. Binary Search/62-allocateBooks.cpp"
-        "4. Binary Search/63-splitArrLargestSum.cpp"
-        "4. Binary Search/64-distBetweenGasStations.cpp"
-        "4. Binary Search/65and66-medianTwoSortedArrDiffSize.cpp"
-        "4. Binary Search/67-kthElementInTwoSortedArr.cpp"
-        "4. Binary Search/68-rowWithMaxOnes.cpp"
-        "4. Binary Search/69-searchInSortedMatrix.cpp"
-        "4. Binary Search/70-searchInSortedMatrix2.cpp"
-        "4. Binary Search/71-findPeakElement2.cpp"
-        "4. Binary Search/72-medianInMatrix.cpp"
-        "5. LinkedList/10-reverseLinkedList.cpp"
-        "5. LinkedList/11-checkLLifPalindrome.cpp"
-        "5. LinkedList/12-addToNumLL.cpp"
-        "5. LinkedList/13-findIntersectionLL.cpp"
-        "5. LinkedList/14-middleOfLL.cpp"
-        "5. LinkedList/15-detectLoopLL.cpp"
-        "5. LinkedList/16-lengthOfLoopLL.cpp"
-        "5. LinkedList/17-deleteMiddleNode.cpp"
-        "5. LinkedList/18-startingPointLoopLL.cpp"
-        "5. LinkedList/19-deleteOccurenceOfKeyDLL.cpp"
-        "5. LinkedList/2-introductionToLinkedList.cpp"
-        "5. LinkedList/20-findPairsWithGivenSumDLL.cpp"
-        "5. LinkedList/21-removeDuplicatesDLL.cpp"
-        "5. LinkedList/22-revNodeKGroupLL.cpp"
-        "5. LinkedList/23-rotateLL.cpp"
-        "5. LinkedList/24-mergeTwoSortedLL.cpp"
-        "5. LinkedList/25-flattenLL.cpp"
-        "5. LinkedList/3-deletionAndInsertionInLL.cpp"
-        "5. LinkedList/4-introToDoublyLL.cpp"
-        "5. LinkedList/5-reverseDoublyLL.cpp"
-        "5. LinkedList/6-addTwoNumInLL.cpp"
-        "5. LinkedList/7-oddEvenLL.cpp"
-        "5. LinkedList/8-sortLLZerosOnesTwos.cpp"
-        "5. LinkedList/9-rmNthNodeFromEnd.cpp"
-        "6. Recursions/introToRec.cpp")
+# Automatically discover all .cpp files (including newly added folders/files)
+file(GLOB_RECURSE DSA_SOURCES CONFIGURE_DEPENDS
+        "${CMAKE_SOURCE_DIR}/*.cpp"
+)
+
+# Exclude build directories, IDE/VCS metadata, and helper scripts
+list(FILTER DSA_SOURCES EXCLUDE REGEX "/(cmake-build-[^/]*|build|CMakeFiles|\\.git|\\.idea|\\.vscode|scripts)/")
+
+foreach(src_file IN LISTS DSA_SOURCES)
+    get_filename_component(raw_name "${src_file}" NAME_WE)
+    string(REGEX REPLACE "[^A-Za-z0-9_.+-]" "_" target_name "${raw_name}")
+
+    # Disambiguate if two folders ever share the same filename
+    if(TARGET "${target_name}")
+        file(RELATIVE_PATH rel_path "${CMAKE_SOURCE_DIR}" "${src_file}")
+        string(REGEX REPLACE "\\.[^.]*$" "" rel_stem "${rel_path}")
+        string(REGEX REPLACE "[^A-Za-z0-9_.+-]" "_" target_name "${rel_stem}")
+    endif()
+
+    add_executable("${target_name}" "${src_file}")
+endforeach()

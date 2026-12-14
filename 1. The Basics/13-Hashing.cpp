@@ -38,7 +38,7 @@ int main(){
 
     int hash[256] = {0};
     for(int i = 0; i < s.size(); i++){
-        hash[s[i]]++;
+        hash[static_cast<unsigned char>(s[i])]++;
     }
 
     int q;
@@ -46,7 +46,7 @@ int main(){
     while(q--){
         char c;
         cin >> c;
-        cout << hash[c] << endl;
+        cout << hash[static_cast<unsigned char>(c)] << endl;
     }
     return 0;
 }

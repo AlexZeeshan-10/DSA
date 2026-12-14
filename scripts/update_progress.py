@@ -4,7 +4,13 @@ import glob
 
 print("Updating Progress Tracker in Readme.md...")
 
-dirs = [d for d in os.listdir('.') if os.path.isdir(d) and not d.startswith('.') and d != 'scripts']
+dirs = [
+    d for d in os.listdir('.')
+    if os.path.isdir(d)
+    and not d.startswith('.')
+    and not d.startswith('cmake-build')
+    and d not in ('scripts', 'build')
+]
 dirs.sort()
 
 table_lines = [

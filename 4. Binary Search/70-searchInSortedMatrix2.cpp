@@ -11,6 +11,7 @@ bool searchMatrixBrute(std::vector<std::vector<int>> &matrix, int target)
                 return true;
         }
     }
+    return false;
 }
 
 bool searchMatrixBS(std::vector<std::vector<int>> &matrix, int target)
