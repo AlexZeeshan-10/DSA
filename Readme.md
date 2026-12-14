@@ -153,6 +153,7 @@ Current Focus:
 * VS Code
 * Git
 * GitHub
+* CLion
 
 ---
 
